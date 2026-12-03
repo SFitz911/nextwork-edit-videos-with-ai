@@ -1,0 +1,28 @@
+# transcripts/meir.edit.txt: written by tools/transcript_edit.py init
+# from words/meir.json. One sentence per line: time, then the speech.
+# Wrap words in [[double brackets]] to CUT them. Remove the brackets to restore them.
+# Do not add, delete, reorder or retype words; render checks the text.
+
+00:01.04 | [[You speak often of growing up in Northern Maine and Caribou.]]
+00:05.40 | [[Tell me what you kind of, anything about that experience of growing up in Northern Maine that prepared you for this next experience?]]
+00:14.81 | I think for me growing up in a place that was pretty remote, had a lot of trees around a lot of nature.
+00:21.01 | I think that really ignited in me, this passion for exploration and this appreciation for nature and really the scientific curiosity in trying to learn more and understand more about the natural world around us.
+00:32.75 | That was something that got me interested in my previous career as a physiologist and a biologist.
+00:38.11 | And of course the same is true in this role as an astronaut now.
+00:45.00 | I've been following you on Instagram and we've seen you describe yourself as a foodie.
+00:49.84 | So what do you think about the food that you'll be experiencing up on the space station?
+00:54.74 | We actually have quite a wide variety of food items on the space station now.
+00:59.58 | There is a food lab at NASA in Johnson Space Center which develops new foods all the time.
+01:04.58 | We also have access to foods from the Russians and our international partners as well.
+01:08.90 | And I'll be participating in a food physiology experiment too looking at some of the newer few items and some of the different nutrients and seeing how that helps us maintain our fitness and keep us healthy while on board.
+01:20.74 | So I'm excited about sampling all of those things.
+01:27.04 | Many people across the US and especially here in Maine watching as you're going through this experience.
+01:33.36 | Do you have any message in particular for your fellow mainers and the children especially who will be watching?
+01:41.56 | Well, first of all, I'm really just excited to share this adventure with everybody.
+01:45.60 | This is certainly nothing that I could have accomplished on my own and it really started back to the foundations of my childhood and my education right there in the state of Maine.
+01:54.66 | And I think especially for the children watching it is really too important.
+01:57.94 | It was very important to remember it doesn't matter where you come from or what specific aspects of your past are there.
+02:05.32 | You can really do whatever it is that you want, whatever it is that you set your mind to as long as you put the work in and you remain dedicated to that.
+02:17.97 | Well, thank you so much and best of luck with everything and we'll look forward to seeing you and you visit Maine next.
+02:24.11 | Okay, thanks very much.
+02:25.27 | Can't wait to go back to Maine after space.

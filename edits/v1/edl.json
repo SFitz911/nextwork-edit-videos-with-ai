@@ -1,0 +1,1220 @@
+{
+  "version": "v1",
+  "source": "raw/meir.mp4",
+  "transcript": "transcripts/meir.edit.txt",
+  "style": "styles/live-shot-plain.json",
+  "frame": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "note": "landscape, same as source; no crop or scale"
+  },
+  "words": {
+    "total": 439,
+    "kept": 405,
+    "cut": 34
+  },
+  "bracketed_lines": [
+    {
+      "line": 6,
+      "time": "00:01.04",
+      "text": "[[You speak often of growing up in Northern Maine and Caribou.]]",
+      "cut_words": 11,
+      "words": 11
+    },
+    {
+      "line": 7,
+      "time": "00:05.40",
+      "text": "[[Tell me what you kind of, anything about that experience of growing up in Northern Maine that prepared you for this next experience?]]",
+      "cut_words": 23,
+      "words": 23
+    }
+  ],
+  "params": {
+    "pause_keep_s": {
+      "value": 0.4,
+      "status": "CHOSEN"
+    },
+    "gap_max_s": {
+      "value": 0.8,
+      "status": "CHOSEN"
+    },
+    "long_break_min_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "loudness_target_lufs": {
+      "value": -24.0,
+      "status": "CHOSEN"
+    },
+    "true_peak_ceiling_dbfs": {
+      "value": -1.0,
+      "status": "CHOSEN"
+    },
+    "words_per_chunk": {
+      "value": 4,
+      "status": "CHOSEN"
+    },
+    "chunk_seconds": {
+      "value": 2.0,
+      "status": "CHOSEN"
+    },
+    "chunk_breaks_at_pause_s": {
+      "value": 0.5,
+      "status": "CHOSEN"
+    },
+    "font_px": {
+      "value": 36,
+      "status": "CHOSEN"
+    },
+    "punch_in_enabled": {
+      "value": true,
+      "status": "CHOSEN"
+    },
+    "punch_in_scale": {
+      "value": 1.05,
+      "status": "CHOSEN"
+    },
+    "punch_in_hold_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "punch_in_ramp_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "punch_in_every_s": {
+      "value": 30.0,
+      "status": "CHOSEN"
+    },
+    "card_duration_s": {
+      "value": 2.8,
+      "status": "MEASURED"
+    },
+    "card_name": {
+      "value": "Jessica Meir",
+      "status": "CHOSEN"
+    },
+    "card_subtitle": {
+      "value": "NASA astronaut, live interview, September 2019",
+      "status": "CHOSEN"
+    },
+    "card_background": {
+      "value": "#0B1F3A",
+      "status": "CHOSEN"
+    },
+    "card_portrait_source_s": {
+      "value": 40.0,
+      "status": "CHOSEN"
+    },
+    "caption_margin_frac": {
+      "value": 0.08,
+      "status": "CHOSEN"
+    },
+    "caption_colour": {
+      "value": "FFFFFF",
+      "status": "CHOSEN"
+    },
+    "silence_db": {
+      "value": -35.0,
+      "status": "CHOSEN in tools/style.py, reused"
+    },
+    "min_silence_s": {
+      "value": 0.25,
+      "status": "CHOSEN in tools/style.py"
+    },
+    "snap_max_s": {
+      "value": 0.5,
+      "status": "CHOSEN"
+    },
+    "margin_s": {
+      "value": 0.05,
+      "status": "CHOSEN"
+    },
+    "fade_s": {
+      "value": 0.008,
+      "status": "CHOSEN"
+    },
+    "loudnorm_lra": {
+      "value": 11.0,
+      "status": "CHOSEN (default; style has no target)"
+    },
+    "caption_min_s": {
+      "value": 0.6,
+      "status": "CHOSEN"
+    },
+    "caption_outline_px": {
+      "value": 3,
+      "status": "CHOSEN"
+    },
+    "card_portrait_w_px": {
+      "value": 340,
+      "status": "CHOSEN"
+    },
+    "card_name_px": {
+      "value": 72,
+      "status": "CHOSEN"
+    },
+    "card_sub_px": {
+      "value": 26,
+      "status": "CHOSEN"
+    }
+  },
+  "captions": [
+    {
+      "n": 1,
+      "start_s": 3.214,
+      "end_s": 3.803,
+      "words": 4,
+      "on_screen_s": 0.589,
+      "text": "I think for me"
+    },
+    {
+      "n": 2,
+      "start_s": 3.803,
+      "end_s": 4.603,
+      "words": 4,
+      "on_screen_s": 0.8,
+      "text": "growing up in a"
+    },
+    {
+      "n": 3,
+      "start_s": 4.603,
+      "end_s": 5.663,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "place that was pretty"
+    },
+    {
+      "n": 4,
+      "start_s": 5.663,
+      "end_s": 6.663,
+      "words": 4,
+      "on_screen_s": 1.0,
+      "text": "remote, had a lot"
+    },
+    {
+      "n": 5,
+      "start_s": 6.663,
+      "end_s": 7.723,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "of trees around a"
+    },
+    {
+      "n": 6,
+      "start_s": 7.723,
+      "end_s": 8.363,
+      "words": 3,
+      "on_screen_s": 0.64,
+      "text": "lot of nature."
+    },
+    {
+      "n": 7,
+      "start_s": 8.943,
+      "end_s": 9.903,
+      "words": 4,
+      "on_screen_s": 0.96,
+      "text": "I think that really"
+    },
+    {
+      "n": 8,
+      "start_s": 9.903,
+      "end_s": 11.423,
+      "words": 4,
+      "on_screen_s": 1.52,
+      "text": "ignited in me, this"
+    },
+    {
+      "n": 9,
+      "start_s": 11.423,
+      "end_s": 13.003,
+      "words": 4,
+      "on_screen_s": 1.58,
+      "text": "passion for exploration and"
+    },
+    {
+      "n": 10,
+      "start_s": 13.003,
+      "end_s": 14.203,
+      "words": 4,
+      "on_screen_s": 1.2,
+      "text": "this appreciation for nature"
+    },
+    {
+      "n": 11,
+      "start_s": 14.543,
+      "end_s": 15.623,
+      "words": 4,
+      "on_screen_s": 1.08,
+      "text": "and really the scientific"
+    },
+    {
+      "n": 12,
+      "start_s": 15.623,
+      "end_s": 17.243,
+      "words": 4,
+      "on_screen_s": 1.62,
+      "text": "curiosity in trying to"
+    },
+    {
+      "n": 13,
+      "start_s": 17.243,
+      "end_s": 18.243,
+      "words": 4,
+      "on_screen_s": 1.0,
+      "text": "learn more and understand"
+    },
+    {
+      "n": 14,
+      "start_s": 18.243,
+      "end_s": 19.363,
+      "words": 4,
+      "on_screen_s": 1.12,
+      "text": "more about the natural"
+    },
+    {
+      "n": 15,
+      "start_s": 19.363,
+      "end_s": 20.903,
+      "words": 4,
+      "on_screen_s": 1.54,
+      "text": "world around us. That"
+    },
+    {
+      "n": 16,
+      "start_s": 20.903,
+      "end_s": 21.663,
+      "words": 4,
+      "on_screen_s": 0.76,
+      "text": "was something that got"
+    },
+    {
+      "n": 17,
+      "start_s": 21.663,
+      "end_s": 22.723,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "me interested in my"
+    },
+    {
+      "n": 18,
+      "start_s": 22.723,
+      "end_s": 23.963,
+      "words": 4,
+      "on_screen_s": 1.24,
+      "text": "previous career as a"
+    },
+    {
+      "n": 19,
+      "start_s": 23.963,
+      "end_s": 25.183,
+      "words": 4,
+      "on_screen_s": 1.22,
+      "text": "physiologist and a biologist."
+    },
+    {
+      "n": 20,
+      "start_s": 25.577,
+      "end_s": 26.137,
+      "words": 4,
+      "on_screen_s": 0.56,
+      "text": "And of course the"
+    },
+    {
+      "n": 21,
+      "start_s": 26.137,
+      "end_s": 27.057,
+      "words": 4,
+      "on_screen_s": 0.92,
+      "text": "same is true in"
+    },
+    {
+      "n": 22,
+      "start_s": 27.057,
+      "end_s": 27.617,
+      "words": 4,
+      "on_screen_s": 0.56,
+      "text": "this role as an"
+    },
+    {
+      "n": 23,
+      "start_s": 27.617,
+      "end_s": 28.337,
+      "words": 2,
+      "on_screen_s": 0.72,
+      "text": "astronaut now."
+    },
+    {
+      "n": 24,
+      "start_s": 32.804,
+      "end_s": 33.587,
+      "words": 4,
+      "on_screen_s": 0.783,
+      "text": "I've been following you"
+    },
+    {
+      "n": 25,
+      "start_s": 33.587,
+      "end_s": 35.187,
+      "words": 4,
+      "on_screen_s": 1.6,
+      "text": "on Instagram and we've"
+    },
+    {
+      "n": 26,
+      "start_s": 35.187,
+      "end_s": 36.167,
+      "words": 4,
+      "on_screen_s": 0.98,
+      "text": "seen you describe yourself"
+    },
+    {
+      "n": 27,
+      "start_s": 36.167,
+      "end_s": 37.367,
+      "words": 4,
+      "on_screen_s": 1.2,
+      "text": "as a foodie. So"
+    },
+    {
+      "n": 28,
+      "start_s": 37.367,
+      "end_s": 37.807,
+      "words": 4,
+      "on_screen_s": 0.44,
+      "text": "what do you think"
+    },
+    {
+      "n": 29,
+      "start_s": 37.807,
+      "end_s": 39.047,
+      "words": 4,
+      "on_screen_s": 1.24,
+      "text": "about the food that"
+    },
+    {
+      "n": 30,
+      "start_s": 39.047,
+      "end_s": 40.247,
+      "words": 4,
+      "on_screen_s": 1.2,
+      "text": "you'll be experiencing up"
+    },
+    {
+      "n": 31,
+      "start_s": 40.247,
+      "end_s": 40.927,
+      "words": 4,
+      "on_screen_s": 0.68,
+      "text": "on the space station?"
+    },
+    {
+      "n": 32,
+      "start_s": 41.956,
+      "end_s": 43.1,
+      "words": 4,
+      "on_screen_s": 1.144,
+      "text": "We actually have quite"
+    },
+    {
+      "n": 33,
+      "start_s": 43.1,
+      "end_s": 44.54,
+      "words": 4,
+      "on_screen_s": 1.44,
+      "text": "a wide variety of"
+    },
+    {
+      "n": 34,
+      "start_s": 44.54,
+      "end_s": 45.54,
+      "words": 4,
+      "on_screen_s": 1.0,
+      "text": "food items on the"
+    },
+    {
+      "n": 35,
+      "start_s": 45.54,
+      "end_s": 46.66,
+      "words": 4,
+      "on_screen_s": 1.12,
+      "text": "space station now. There"
+    },
+    {
+      "n": 36,
+      "start_s": 46.66,
+      "end_s": 47.64,
+      "words": 4,
+      "on_screen_s": 0.98,
+      "text": "is a food lab"
+    },
+    {
+      "n": 37,
+      "start_s": 47.64,
+      "end_s": 48.72,
+      "words": 4,
+      "on_screen_s": 1.08,
+      "text": "at NASA in Johnson"
+    },
+    {
+      "n": 38,
+      "start_s": 48.72,
+      "end_s": 49.88,
+      "words": 4,
+      "on_screen_s": 1.16,
+      "text": "Space Center which develops"
+    },
+    {
+      "n": 39,
+      "start_s": 49.88,
+      "end_s": 50.8,
+      "words": 4,
+      "on_screen_s": 0.92,
+      "text": "new foods all the"
+    },
+    {
+      "n": 40,
+      "start_s": 50.8,
+      "end_s": 52.14,
+      "words": 4,
+      "on_screen_s": 1.34,
+      "text": "time. We also have"
+    },
+    {
+      "n": 41,
+      "start_s": 52.14,
+      "end_s": 53.24,
+      "words": 4,
+      "on_screen_s": 1.1,
+      "text": "access to foods from"
+    },
+    {
+      "n": 42,
+      "start_s": 53.24,
+      "end_s": 54.14,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "the Russians and our"
+    },
+    {
+      "n": 43,
+      "start_s": 54.14,
+      "end_s": 55.58,
+      "words": 4,
+      "on_screen_s": 1.44,
+      "text": "international partners as well."
+    },
+    {
+      "n": 44,
+      "start_s": 55.9,
+      "end_s": 57.08,
+      "words": 4,
+      "on_screen_s": 1.18,
+      "text": "And I'll be participating"
+    },
+    {
+      "n": 45,
+      "start_s": 57.08,
+      "end_s": 58.12,
+      "words": 4,
+      "on_screen_s": 1.04,
+      "text": "in a food physiology"
+    },
+    {
+      "n": 46,
+      "start_s": 58.12,
+      "end_s": 59.66,
+      "words": 4,
+      "on_screen_s": 1.54,
+      "text": "experiment too looking at"
+    },
+    {
+      "n": 47,
+      "start_s": 59.66,
+      "end_s": 60.2,
+      "words": 4,
+      "on_screen_s": 0.54,
+      "text": "some of the newer"
+    },
+    {
+      "n": 48,
+      "start_s": 60.2,
+      "end_s": 61.18,
+      "words": 4,
+      "on_screen_s": 0.98,
+      "text": "few items and some"
+    },
+    {
+      "n": 49,
+      "start_s": 61.18,
+      "end_s": 61.88,
+      "words": 4,
+      "on_screen_s": 0.7,
+      "text": "of the different nutrients"
+    },
+    {
+      "n": 50,
+      "start_s": 61.88,
+      "end_s": 63.08,
+      "words": 4,
+      "on_screen_s": 1.2,
+      "text": "and seeing how that"
+    },
+    {
+      "n": 51,
+      "start_s": 63.08,
+      "end_s": 64.32,
+      "words": 3,
+      "on_screen_s": 1.24,
+      "text": "helps us maintain"
+    },
+    {
+      "n": 52,
+      "start_s": 64.32,
+      "end_s": 66.28,
+      "words": 4,
+      "on_screen_s": 1.96,
+      "text": "our fitness and keep"
+    },
+    {
+      "n": 53,
+      "start_s": 66.28,
+      "end_s": 67.22,
+      "words": 4,
+      "on_screen_s": 0.94,
+      "text": "us healthy while on"
+    },
+    {
+      "n": 54,
+      "start_s": 67.22,
+      "end_s": 68.3,
+      "words": 4,
+      "on_screen_s": 1.08,
+      "text": "board. So I'm excited"
+    },
+    {
+      "n": 55,
+      "start_s": 68.3,
+      "end_s": 69.34,
+      "words": 4,
+      "on_screen_s": 1.04,
+      "text": "about sampling all of"
+    },
+    {
+      "n": 56,
+      "start_s": 69.34,
+      "end_s": 69.94,
+      "words": 2,
+      "on_screen_s": 0.6,
+      "text": "those things."
+    },
+    {
+      "n": 57,
+      "start_s": 74.46,
+      "end_s": 76.38,
+      "words": 4,
+      "on_screen_s": 1.92,
+      "text": "Many people across the"
+    },
+    {
+      "n": 58,
+      "start_s": 76.38,
+      "end_s": 77.3,
+      "words": 4,
+      "on_screen_s": 0.92,
+      "text": "US and especially here"
+    },
+    {
+      "n": 59,
+      "start_s": 77.3,
+      "end_s": 77.9,
+      "words": 2,
+      "on_screen_s": 0.6,
+      "text": "in Maine"
+    },
+    {
+      "n": 60,
+      "start_s": 78.2,
+      "end_s": 79.68,
+      "words": 4,
+      "on_screen_s": 1.48,
+      "text": "watching as you're going"
+    },
+    {
+      "n": 61,
+      "start_s": 79.68,
+      "end_s": 80.68,
+      "words": 4,
+      "on_screen_s": 1.0,
+      "text": "through this experience. Do"
+    },
+    {
+      "n": 62,
+      "start_s": 80.68,
+      "end_s": 82.26,
+      "words": 4,
+      "on_screen_s": 1.58,
+      "text": "you have any message"
+    },
+    {
+      "n": 63,
+      "start_s": 82.26,
+      "end_s": 84.04,
+      "words": 4,
+      "on_screen_s": 1.78,
+      "text": "in particular for your"
+    },
+    {
+      "n": 64,
+      "start_s": 84.04,
+      "end_s": 85.0,
+      "words": 4,
+      "on_screen_s": 0.96,
+      "text": "fellow mainers and the"
+    },
+    {
+      "n": 65,
+      "start_s": 85.0,
+      "end_s": 86.18,
+      "words": 4,
+      "on_screen_s": 1.18,
+      "text": "children especially who will"
+    },
+    {
+      "n": 66,
+      "start_s": 86.18,
+      "end_s": 86.98,
+      "words": 2,
+      "on_screen_s": 0.8,
+      "text": "be watching?"
+    },
+    {
+      "n": 67,
+      "start_s": 87.966,
+      "end_s": 88.913,
+      "words": 4,
+      "on_screen_s": 0.947,
+      "text": "Well, first of all,"
+    },
+    {
+      "n": 68,
+      "start_s": 88.913,
+      "end_s": 89.933,
+      "words": 4,
+      "on_screen_s": 1.02,
+      "text": "I'm really just excited"
+    },
+    {
+      "n": 69,
+      "start_s": 89.933,
+      "end_s": 90.993,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "to share this adventure"
+    },
+    {
+      "n": 70,
+      "start_s": 90.993,
+      "end_s": 92.153,
+      "words": 4,
+      "on_screen_s": 1.16,
+      "text": "with everybody. This is"
+    },
+    {
+      "n": 71,
+      "start_s": 92.153,
+      "end_s": 93.213,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "certainly nothing that I"
+    },
+    {
+      "n": 72,
+      "start_s": 93.213,
+      "end_s": 94.033,
+      "words": 4,
+      "on_screen_s": 0.82,
+      "text": "could have accomplished on"
+    },
+    {
+      "n": 73,
+      "start_s": 94.033,
+      "end_s": 94.793,
+      "words": 4,
+      "on_screen_s": 0.76,
+      "text": "my own and it"
+    },
+    {
+      "n": 74,
+      "start_s": 94.793,
+      "end_s": 96.133,
+      "words": 4,
+      "on_screen_s": 1.34,
+      "text": "really started back to"
+    },
+    {
+      "n": 75,
+      "start_s": 96.133,
+      "end_s": 97.613,
+      "words": 4,
+      "on_screen_s": 1.48,
+      "text": "the foundations of my"
+    },
+    {
+      "n": 76,
+      "start_s": 97.613,
+      "end_s": 98.773,
+      "words": 4,
+      "on_screen_s": 1.16,
+      "text": "childhood and my education"
+    },
+    {
+      "n": 77,
+      "start_s": 98.773,
+      "end_s": 99.793,
+      "words": 4,
+      "on_screen_s": 1.02,
+      "text": "right there in the"
+    },
+    {
+      "n": 78,
+      "start_s": 99.793,
+      "end_s": 100.393,
+      "words": 3,
+      "on_screen_s": 0.6,
+      "text": "state of Maine."
+    },
+    {
+      "n": 79,
+      "start_s": 100.993,
+      "end_s": 101.653,
+      "words": 4,
+      "on_screen_s": 0.66,
+      "text": "And I think especially"
+    },
+    {
+      "n": 80,
+      "start_s": 101.653,
+      "end_s": 102.733,
+      "words": 4,
+      "on_screen_s": 1.08,
+      "text": "for the children watching"
+    },
+    {
+      "n": 81,
+      "start_s": 102.733,
+      "end_s": 103.633,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "it is really too"
+    },
+    {
+      "n": 82,
+      "start_s": 103.633,
+      "end_s": 105.453,
+      "words": 4,
+      "on_screen_s": 1.82,
+      "text": "important. It was very"
+    },
+    {
+      "n": 83,
+      "start_s": 105.453,
+      "end_s": 106.833,
+      "words": 4,
+      "on_screen_s": 1.38,
+      "text": "important to remember it"
+    },
+    {
+      "n": 84,
+      "start_s": 106.833,
+      "end_s": 107.613,
+      "words": 4,
+      "on_screen_s": 0.78,
+      "text": "doesn't matter where you"
+    },
+    {
+      "n": 85,
+      "start_s": 107.613,
+      "end_s": 109.173,
+      "words": 4,
+      "on_screen_s": 1.56,
+      "text": "come from or what"
+    },
+    {
+      "n": 86,
+      "start_s": 109.173,
+      "end_s": 110.593,
+      "words": 4,
+      "on_screen_s": 1.42,
+      "text": "specific aspects of your"
+    },
+    {
+      "n": 87,
+      "start_s": 110.593,
+      "end_s": 111.773,
+      "words": 4,
+      "on_screen_s": 1.18,
+      "text": "past are there. You"
+    },
+    {
+      "n": 88,
+      "start_s": 111.773,
+      "end_s": 112.673,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "can really do whatever"
+    },
+    {
+      "n": 89,
+      "start_s": 112.673,
+      "end_s": 113.453,
+      "words": 4,
+      "on_screen_s": 0.78,
+      "text": "it is that you"
+    },
+    {
+      "n": 90,
+      "start_s": 113.453,
+      "end_s": 114.273,
+      "words": 4,
+      "on_screen_s": 0.82,
+      "text": "want, whatever it is"
+    },
+    {
+      "n": 91,
+      "start_s": 114.273,
+      "end_s": 114.773,
+      "words": 4,
+      "on_screen_s": 0.5,
+      "text": "that you set your"
+    },
+    {
+      "n": 92,
+      "start_s": 114.773,
+      "end_s": 116.153,
+      "words": 4,
+      "on_screen_s": 1.38,
+      "text": "mind to as long"
+    },
+    {
+      "n": 93,
+      "start_s": 116.153,
+      "end_s": 116.833,
+      "words": 4,
+      "on_screen_s": 0.68,
+      "text": "as you put the"
+    },
+    {
+      "n": 94,
+      "start_s": 116.833,
+      "end_s": 117.833,
+      "words": 4,
+      "on_screen_s": 1.0,
+      "text": "work in and you"
+    },
+    {
+      "n": 95,
+      "start_s": 117.833,
+      "end_s": 118.893,
+      "words": 4,
+      "on_screen_s": 1.06,
+      "text": "remain dedicated to that."
+    },
+    {
+      "n": 96,
+      "start_s": 124.303,
+      "end_s": 125.203,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "Well, thank you so"
+    },
+    {
+      "n": 97,
+      "start_s": 125.203,
+      "end_s": 125.983,
+      "words": 4,
+      "on_screen_s": 0.78,
+      "text": "much and best of"
+    },
+    {
+      "n": 98,
+      "start_s": 125.983,
+      "end_s": 126.603,
+      "words": 4,
+      "on_screen_s": 0.62,
+      "text": "luck with everything and"
+    },
+    {
+      "n": 99,
+      "start_s": 126.603,
+      "end_s": 127.283,
+      "words": 4,
+      "on_screen_s": 0.68,
+      "text": "we'll look forward to"
+    },
+    {
+      "n": 100,
+      "start_s": 127.283,
+      "end_s": 127.983,
+      "words": 4,
+      "on_screen_s": 0.7,
+      "text": "seeing you and you"
+    },
+    {
+      "n": 101,
+      "start_s": 127.983,
+      "end_s": 129.003,
+      "words": 3,
+      "on_screen_s": 1.02,
+      "text": "visit Maine next."
+    },
+    {
+      "n": 102,
+      "start_s": 129.98,
+      "end_s": 131.07,
+      "words": 4,
+      "on_screen_s": 1.09,
+      "text": "Okay, thanks very much."
+    },
+    {
+      "n": 103,
+      "start_s": 131.07,
+      "end_s": 131.65,
+      "words": 4,
+      "on_screen_s": 0.58,
+      "text": "Can't wait to go"
+    },
+    {
+      "n": 104,
+      "start_s": 131.65,
+      "end_s": 132.31,
+      "words": 4,
+      "on_screen_s": 0.66,
+      "text": "back to Maine after"
+    },
+    {
+      "n": 105,
+      "start_s": 132.31,
+      "end_s": 132.91,
+      "words": 1,
+      "on_screen_s": 0.6,
+      "text": "space."
+    }
+  ],
+  "zooms": [
+    {
+      "start_output_s": 32.804,
+      "ramp_in_end_output_s": 35.804,
+      "hold_end_output_s": 38.804,
+      "end_output_s": 41.804,
+      "scale_at_top": 1.05,
+      "start_content_s": 30.004
+    },
+    {
+      "start_output_s": 63.08,
+      "ramp_in_end_output_s": 66.08,
+      "hold_end_output_s": 69.08,
+      "end_output_s": 72.08,
+      "scale_at_top": 1.05,
+      "start_content_s": 60.28
+    },
+    {
+      "start_output_s": 93.213,
+      "ramp_in_end_output_s": 96.213,
+      "hold_end_output_s": 99.213,
+      "end_output_s": 102.213,
+      "scale_at_top": 1.05,
+      "start_content_s": 90.413
+    },
+    {
+      "start_output_s": 124.303,
+      "ramp_in_end_output_s": 127.303,
+      "hold_end_output_s": 130.303,
+      "end_output_s": 133.303,
+      "scale_at_top": 1.05,
+      "start_content_s": 121.503
+    }
+  ],
+  "card": {
+    "duration_s": 2.8,
+    "name": "Jessica Meir",
+    "subtitle": "NASA astronaut, live interview, September 2019",
+    "background": "#0B1F3A",
+    "portrait_from_source_s": 40.0
+  },
+  "frames": [
+    {
+      "name": "card",
+      "time_s": 1.4,
+      "file": "frames/card.png"
+    },
+    {
+      "name": "caption",
+      "time_s": 23.343,
+      "file": "frames/caption.png"
+    },
+    {
+      "name": "zoom_mid",
+      "time_s": 37.304,
+      "file": "frames/zoom_mid.png"
+    },
+    {
+      "name": "end",
+      "time_s": 135.7,
+      "file": "frames/end.png"
+    }
+  ],
+  "removed": [
+    {
+      "start": 0.0,
+      "end": 14.881,
+      "reason": "cut"
+    },
+    {
+      "start": 37.45,
+      "end": 37.91,
+      "reason": "pause"
+    },
+    {
+      "start": 54.291,
+      "end": 54.756,
+      "reason": "pause"
+    },
+    {
+      "start": 100.762,
+      "end": 101.433,
+      "reason": "pause"
+    },
+    {
+      "start": 143.454,
+      "end": 143.98,
+      "reason": "pause"
+    }
+  ],
+  "pauses": [
+    {
+      "where": "inside a kept run",
+      "start": 37.25,
+      "end": 38.11,
+      "measured_s": 0.86,
+      "kept_s": 0.4,
+      "action": "shortened"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 54.091,
+      "end": 54.956,
+      "measured_s": 0.865,
+      "kept_s": 0.4,
+      "action": "shortened"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 100.562,
+      "end": 101.633,
+      "measured_s": 1.07,
+      "kept_s": 0.4,
+      "action": "shortened"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 143.254,
+      "end": 144.18,
+      "measured_s": 0.926,
+      "kept_s": 0.4,
+      "action": "shortened"
+    },
+    {
+      "where": "head",
+      "start": 1.04,
+      "end": 12.3,
+      "measured_s": 1.758,
+      "kept_s": 0.4,
+      "action": "shortened"
+    }
+  ],
+  "long_breaks_left": [
+    {
+      "where": "inside a kept run",
+      "start": 41.024,
+      "end": 45.337,
+      "measured_s": 4.313,
+      "action": "left as is"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 82.754,
+      "end": 87.46,
+      "measured_s": 4.706,
+      "action": "left as is"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 132.634,
+      "end": 137.867,
+      "measured_s": 5.233,
+      "action": "left as is"
+    }
+  ],
+  "pauses_left_alone_at_or_under_gap_max": 19,
+  "pieces": [
+    {
+      "start_frame": 223,
+      "end_frame": 562,
+      "start_s": 14.8667,
+      "end_s": 37.4667,
+      "duration_s": 22.6
+    },
+    {
+      "start_frame": 569,
+      "end_frame": 814,
+      "start_s": 37.9333,
+      "end_s": 54.2667,
+      "duration_s": 16.3333
+    },
+    {
+      "start_frame": 821,
+      "end_frame": 1511,
+      "start_s": 54.7333,
+      "end_s": 100.7333,
+      "duration_s": 46.0
+    },
+    {
+      "start_frame": 1521,
+      "end_frame": 2152,
+      "start_s": 101.4,
+      "end_s": 143.4667,
+      "duration_s": 42.0667
+    },
+    {
+      "start_frame": 2160,
+      "end_frame": 2250,
+      "start_s": 144.0,
+      "end_s": 150.0,
+      "duration_s": 6.0
+    }
+  ],
+  "expected_duration_s": 135.8,
+  "source_duration_s": 150.0,
+  "removed_s": 17.0,
+  "output": {
+    "path": "render.mp4",
+    "duration_s": 135.801,
+    "integrated_lufs": -24.0,
+    "true_peak_dbfs": -8.5,
+    "loudness_range_lu": 8.0,
+    "loudnorm_measured": {
+      "input_i": "-18.21",
+      "input_tp": "-2.74",
+      "input_lra": "7.80",
+      "input_thresh": "-28.92",
+      "output_i": "-24.45",
+      "output_tp": "-7.55",
+      "output_lra": "7.10",
+      "output_thresh": "-35.09",
+      "normalization_type": "dynamic",
+      "target_offset": "0.45"
+    }
+  }
+}

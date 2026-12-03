@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 960
+PlayResY: 540
+WrapStyle: 2
+ScaledBorderAndShadow: no
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Sans,50.4,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,0,0,0,0,100,100,0,0,3,6,0,2,40,40,12,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.96,Caption,,0,0,0,,your anchor to feeling
+Dialogue: 0,0:00:01.96,0:00:02.80,Caption,,0,0,0,,like you're at home.
+Dialogue: 0,0:00:03.95,0:00:04.45,Caption,,0,0,0,,I have a few
+Dialogue: 0,0:00:04.45,0:00:05.31,Caption,,0,0,0,,things from home that
+Dialogue: 0,0:00:05.31,0:00:06.19,Caption,,0,0,0,,remind me of some
+Dialogue: 0,0:00:06.19,0:00:07.15,Caption,,0,0,0,,of my family and
+Dialogue: 0,0:00:07.15,0:00:08.07,Caption,,0,0,0,,loved ones and I
+Dialogue: 0,0:00:08.07,0:00:09.39,Caption,,0,0,0,,have some significant items
+Dialogue: 0,0:00:09.39,0:00:10.43,Caption,,0,0,0,,from places that I'm
+Dialogue: 0,0:00:10.43,0:00:12.17,Caption,,0,0,0,,affiliated with as well.
+Dialogue: 0,0:00:12.61,0:00:13.59,Caption,,0,0,0,,There is definitely a
+Dialogue: 0,0:00:13.59,0:00:15.59,Caption,,0,0,0,,Scripps Institution of Ocean....................................
+Dialogue: 0,0:00:15.59,0:00:16.21,Caption,,0,0,0,,as well as some
+Dialogue: 0,0:00:16.21,0:00:17.11,Caption,,0,0,0,,other items from San
+Dialogue: 0,0:00:17.11,0:00:18.31,Caption,,0,0,0,,Diego. So stay tuned
+Dialogue: 0,0:00:18.31,0:00:18.83,Caption,,0,0,0,,to look out for
+Dialogue: 0,0:00:18.83,0:00:19.43,Caption,,0,0,0,,those.
+Dialogue: 0,0:00:24.25,0:00:26.07,Caption,,0,0,0,,About it. Congratulations on
+Dialogue: 0,0:00:26.07,0:00:27.01,Caption,,0,0,0,,your upcoming trip on
+Dialogue: 0,0:00:27.01,0:00:28.37,Caption,,0,0,0,,the 25th and hopefully
+Dialogue: 0,0:00:28.37,0:00:29.15,Caption,,0,0,0,,we'll be able to
+Dialogue: 0,0:00:29.15,0:00:29.89,Caption,,0,0,0,,talk to you again
+Dialogue: 0,0:00:29.89,0:00:31.01,Caption,,0,0,0,,perhaps when you're on
+Dialogue: 0,0:00:31.01,0:00:31.91,Caption,,0,0,0,,the space station. Have
+Dialogue: 0,0:00:31.91,0:00:32.51,Caption,,0,0,0,,a great trip.
+Dialogue: 0,0:00:33.25,0:00:34.41,Caption,,0,0,0,,That would be wonderful.
+Dialogue: 0,0:00:34.41,0:00:35.25,Caption,,0,0,0,,Thank you very much.
+Dialogue: 0,0:01:06.58,0:01:07.18,Caption,,0,0,0,,Thank you.

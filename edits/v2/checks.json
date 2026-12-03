@@ -1,0 +1,575 @@
+{
+  "how": "check_v2.py: ffmpeg frames and audio; stdlib pixel scans. Thresholds: text = min(R,G,B) >= 235; dark = luma <= 110; bright (tag, card text) = luma >= 150 (card text >= 160).",
+  "name_patch_raw": {
+    "box": {
+      "x0": 477,
+      "y0": 438,
+      "x1": 588,
+      "y1": 491,
+      "w": 112,
+      "h": 54
+    },
+    "how": "bright pixels (luma>=150) in raw/meir.mp4 at 10 s, x 468..600, y 420..506; the tag is static across the clip (contact sheet)"
+  },
+  "tag_position_check_30s": {
+    "v1_measured": {
+      "x0": 476,
+      "y0": 441,
+      "x1": 588,
+      "y1": 494,
+      "w": 113,
+      "h": 54
+    },
+    "v2_measured": {
+      "x0": 476,
+      "y0": 388,
+      "x1": 575,
+      "y1": 435,
+      "w": 100,
+      "h": 48
+    },
+    "v1_predicted": [
+      477.0,
+      438.0,
+      588.0,
+      491.0
+    ],
+    "v2_predicted": [
+      477.4,
+      386.1,
+      575.0,
+      432.8
+    ],
+    "how": "measured: bright pixels in the frame; predicted: raw box through the zoom and (v2) the picture scale"
+  },
+  "tag_position_check_66s_zoom_top": {
+    "v2_measured": {
+      "x0": 482,
+      "y0": 395,
+      "x1": 585,
+      "y1": 444,
+      "w": 104,
+      "h": 50
+    },
+    "v2_predicted": [
+      477.2,
+      393.5,
+      579.7,
+      442.5
+    ],
+    "how": "66.60 s is on the 1.05 punch-in plateau (66.08 to 69.08 s in output time); the scan stops at y=470, above the caption box; v1 has a caption over the tag there, so only v2 is measured"
+  },
+  "item1_card": {
+    "v1": {
+      "bands": [
+        {
+          "x0": 57,
+          "y0": 211,
+          "x1": 338,
+          "y1": 256,
+          "w": 282,
+          "h": 46
+        },
+        {
+          "x0": 62,
+          "y0": 293,
+          "x1": 441,
+          "y1": 309,
+          "w": 380,
+          "h": 17
+        }
+      ],
+      "text_right_edge_x": 441,
+      "portrait_left_x": 620,
+      "clear_of_portrait": true
+    },
+    "v2": {
+      "bands": [
+        {
+          "x0": 54,
+          "y0": 202,
+          "x1": 506,
+          "y1": 276,
+          "w": 453,
+          "h": 75
+        },
+        {
+          "x0": 62,
+          "y0": 300,
+          "x1": 286,
+          "y1": 320,
+          "w": 225,
+          "h": 21
+        },
+        {
+          "x0": 62,
+          "y0": 336,
+          "x1": 359,
+          "y1": 359,
+          "w": 298,
+          "h": 24
+        }
+      ],
+      "text_right_edge_x": 506,
+      "portrait_left_x": 620,
+      "clear_of_portrait": true
+    },
+    "name_ratio_height": 1.63,
+    "name_ratio_width": 1.606,
+    "how": "card frame at 1.40 s; text = luma >= 160 left of x=620; bands = rows of text; band 0 is the name"
+  },
+  "item2_captions": {
+    "frames": {
+      "00:06": {
+        "v1": {
+          "t_out_s": 6.3,
+          "text": {
+            "x0": 387,
+            "y0": 470,
+            "x1": 574,
+            "y1": 489,
+            "w": 188,
+            "h": 20
+          },
+          "dark_box_or_outline": {
+            "x0": 383,
+            "y0": 466,
+            "x1": 577,
+            "y1": 493,
+            "w": 195,
+            "h": 28
+          }
+        },
+        "v2": {
+          "t_out_s": 6.3,
+          "text": {
+            "x0": 349,
+            "y0": 490,
+            "x1": 612,
+            "y1": 518,
+            "w": 264,
+            "h": 29
+          },
+          "dark_box_or_outline": {
+            "x0": 340,
+            "y0": 471,
+            "x1": 619,
+            "y1": 534,
+            "w": 280,
+            "h": 64
+          }
+        },
+        "t_out_s": 6.3
+      },
+      "00:23": {
+        "v1": {
+          "t_out_s": 23.34,
+          "text": {
+            "x0": 371,
+            "y0": 471,
+            "x1": 588,
+            "y1": 492,
+            "w": 218,
+            "h": 22
+          },
+          "dark_box_or_outline": {
+            "x0": 367,
+            "y0": 467,
+            "x1": 592,
+            "y1": 496,
+            "w": 226,
+            "h": 30
+          }
+        },
+        "v2": {
+          "t_out_s": 23.34,
+          "text": {
+            "x0": 327,
+            "y0": 491,
+            "x1": 632,
+            "y1": 522,
+            "w": 306,
+            "h": 32
+          },
+          "dark_box_or_outline": {
+            "x0": 317,
+            "y0": 471,
+            "x1": 642,
+            "y1": 534,
+            "w": 326,
+            "h": 64
+          }
+        },
+        "t_out_s": 23.34
+      },
+      "01:06": {
+        "v1": {
+          "t_out_s": 66.6,
+          "text": {
+            "x0": 375,
+            "y0": 470,
+            "x1": 584,
+            "y1": 492,
+            "w": 210,
+            "h": 23
+          },
+          "dark_box_or_outline": {
+            "x0": 371,
+            "y0": 466,
+            "x1": 588,
+            "y1": 496,
+            "w": 218,
+            "h": 31
+          }
+        },
+        "v2": {
+          "t_out_s": 66.6,
+          "text": {
+            "x0": 332,
+            "y0": 490,
+            "x1": 627,
+            "y1": 521,
+            "w": 296,
+            "h": 32
+          },
+          "dark_box_or_outline": {
+            "x0": 323,
+            "y0": 471,
+            "x1": 636,
+            "y1": 533,
+            "w": 314,
+            "h": 63
+          }
+        },
+        "t_out_s": 66.6
+      }
+    },
+    "width_ratio_same_caption_00_23": 1.404,
+    "height_ratio_same_caption_00_23": 1.455,
+    "how": "captions.ass rendered alone over mid grey at the same moment; text box from white pixels, box/outline from dark pixels",
+    "box_vs_band_mean_rgb_23_34s": {
+      "band_below_picture_x100_200_y490_530": [
+        11.0,
+        31.0,
+        58.0
+      ],
+      "box_left_of_text_x319_325_y480_530": [
+        3.7,
+        10.4,
+        21.8
+      ],
+      "how": "v2 frame at 23.34 s; the box region is left of the caption text, inside the box"
+    },
+    "longest_three_v2": [
+      {
+        "text": "international partners as well.",
+        "text_w": 460
+      },
+      {
+        "text": "physiologist and a biologist.",
+        "text_w": 429
+      },
+      {
+        "text": "this appreciation for nature",
+        "text_w": 425
+      }
+    ]
+  },
+  "item2_patch_overlap": {
+    "frames": {
+      "00:06": {
+        "v1_caption_text_box": [
+          387,
+          470,
+          574,
+          489
+        ],
+        "v1_tag_box": [
+          477.0,
+          438.0,
+          588.0,
+          491.0
+        ],
+        "v1_overlap": true,
+        "v2_caption_box": [
+          340,
+          471,
+          619,
+          534
+        ],
+        "v2_tag_box": [
+          477.4,
+          386.1,
+          575.0,
+          432.8
+        ],
+        "v2_overlap": false,
+        "v2_gap_px_between_tag_bottom_and_box_top": 38.2
+      },
+      "00:23": {
+        "v1_caption_text_box": [
+          371,
+          471,
+          588,
+          492
+        ],
+        "v1_tag_box": [
+          477.0,
+          438.0,
+          588.0,
+          491.0
+        ],
+        "v1_overlap": true,
+        "v2_caption_box": [
+          317,
+          471,
+          642,
+          534
+        ],
+        "v2_tag_box": [
+          477.4,
+          386.1,
+          575.0,
+          432.8
+        ],
+        "v2_overlap": false,
+        "v2_gap_px_between_tag_bottom_and_box_top": 38.2
+      },
+      "01:06": {
+        "v1_caption_text_box": [
+          375,
+          470,
+          584,
+          492
+        ],
+        "v1_tag_box": [
+          476.9,
+          446.4,
+          593.4,
+          502.1
+        ],
+        "v1_overlap": true,
+        "v2_caption_box": [
+          323,
+          471,
+          636,
+          533
+        ],
+        "v2_tag_box": [
+          477.2,
+          393.5,
+          579.7,
+          442.5
+        ],
+        "v2_overlap": false,
+        "v2_gap_px_between_tag_bottom_and_box_top": 28.5
+      }
+    },
+    "how": "predicted tag box (raw box, zoom, v2 scale) vs the caption text box (v1) or dark box (v2)"
+  },
+  "item3_ending": {
+    "audio_0p25s_windows": {
+      "v1": [
+        {
+          "t0_s": 132.8,
+          "dur_s": 0.25,
+          "mean_db": -60.8,
+          "max_db": -43.9
+        },
+        {
+          "t0_s": 133.3,
+          "dur_s": 0.25,
+          "mean_db": -72.2,
+          "max_db": -60.8
+        },
+        {
+          "t0_s": 133.8,
+          "dur_s": 0.25,
+          "mean_db": -83.3,
+          "max_db": -72.2
+        },
+        {
+          "t0_s": 134.3,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -84.3
+        },
+        {
+          "t0_s": 134.8,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -84.3
+        },
+        {
+          "t0_s": 135.3,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -91.0
+        },
+        {
+          "t0_s": 135.55,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -91.0
+        }
+      ],
+      "v2": [
+        {
+          "t0_s": 132.8,
+          "dur_s": 0.25,
+          "mean_db": -60.8,
+          "max_db": -43.9
+        },
+        {
+          "t0_s": 133.3,
+          "dur_s": 0.25,
+          "mean_db": -72.2,
+          "max_db": -60.8
+        },
+        {
+          "t0_s": 133.8,
+          "dur_s": 0.25,
+          "mean_db": -83.3,
+          "max_db": -72.2
+        },
+        {
+          "t0_s": 134.3,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -84.3
+        },
+        {
+          "t0_s": 134.8,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -90.3
+        },
+        {
+          "t0_s": 135.3,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -91.0
+        },
+        {
+          "t0_s": 135.55,
+          "dur_s": 0.25,
+          "mean_db": -91.0,
+          "max_db": -91.0
+        }
+      ]
+    },
+    "audio_last_1s_134_80_to_135_80": {
+      "v1": {
+        "t0_s": 134.8,
+        "dur_s": 1.0,
+        "mean_db": -91.0,
+        "max_db": -84.3
+      },
+      "v2": {
+        "t0_s": 134.8,
+        "dur_s": 1.0,
+        "mean_db": -91.0,
+        "max_db": -90.3
+      }
+    },
+    "picture_mean_luma": {
+      "v1": [
+        {
+          "t_s": 133.5,
+          "mean_luma": 33.44
+        },
+        {
+          "t_s": 134.5,
+          "mean_luma": 33.58
+        },
+        {
+          "t_s": 134.8,
+          "mean_luma": 33.51
+        },
+        {
+          "t_s": 135.2,
+          "mean_luma": 33.49
+        },
+        {
+          "t_s": 135.7,
+          "mean_luma": 33.42
+        }
+      ],
+      "v2": [
+        {
+          "t_s": 133.5,
+          "mean_luma": 32.24
+        },
+        {
+          "t_s": 134.5,
+          "mean_luma": 32.37
+        },
+        {
+          "t_s": 134.8,
+          "mean_luma": 32.28
+        },
+        {
+          "t_s": 135.2,
+          "mean_luma": 18.75
+        },
+        {
+          "t_s": 135.7,
+          "mean_luma": 1.07
+        }
+      ]
+    },
+    "how": "ffmpeg volumedetect on 0.25 s windows and on the last 1.0 s; mean luma (0..255) over all pixels of the decoded frame"
+  },
+  "fix_pngs": {
+    "item1_card": {
+      "file": "fixes/item1_card.png",
+      "labels_drawn": true,
+      "rows": [
+        {
+          "v1_v2_at_s": 1.4,
+          "label": "card"
+        }
+      ]
+    },
+    "item2_captions": {
+      "file": "fixes/item2_captions.png",
+      "labels_drawn": false,
+      "rows": [
+        {
+          "v1_v2_at_s": 6.3,
+          "label": "00:06"
+        },
+        {
+          "v1_v2_at_s": 23.34,
+          "label": "00:23"
+        },
+        {
+          "v1_v2_at_s": 66.6,
+          "label": "01:06"
+        }
+      ]
+    },
+    "item3_ending": {
+      "file": "fixes/item3_ending.png",
+      "labels_drawn": false,
+      "rows": [
+        {
+          "v1_v2_at_s": 133.5,
+          "label": "02:13"
+        },
+        {
+          "v1_v2_at_s": 134.8,
+          "label": "02:14"
+        },
+        {
+          "v1_v2_at_s": 135.3,
+          "label": "02:15"
+        },
+        {
+          "v1_v2_at_s": 135.7,
+          "label": "02:15"
+        }
+      ]
+    }
+  }
+}

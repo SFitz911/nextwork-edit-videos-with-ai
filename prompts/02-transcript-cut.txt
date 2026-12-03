@@ -1,0 +1,6 @@
+Now I want a transcript-controlled cut. Build tools/transcript_edit.py with these commands:
+- `python3 tools/transcript_edit.py init` writes transcripts/meir.edit.txt from words/meir.json: the speech as readable text, one sentence per line with its start time, where a word wrapped in [[double brackets]] is cut. 
+- `python3 tools/transcript_edit.py render <version>` reads that file and cuts the video to the words NOT in brackets (on word boundaries, small safety margin, shortened pauses per styles/live-shot-plain.json), and writes edits/<version>/render.mp4 and edl.json. Cutting a word is wrapping it in brackets; restoring it is removing the brackets, then rendering again.
+For now render with the style's cut and sound blocks only (no captions yet): loudness-normalised, landscape as the source.
+
+Then run it as a real exercise: init, bracket the interviewer's question and the filler words, and render `t1`. Then also cut the sentence in her answer where she talks about her previous career, render `t2`, and restore it again to render `t3`; show with ffprobe durations that t3 is longer than t2 and that t3 matches t1. Write edits/transcript-cut-demo.md with the three durations and the exact text lines you bracketed.

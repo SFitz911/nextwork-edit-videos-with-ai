@@ -1,0 +1,16 @@
+# transcripts/ref6.edit.txt: written by tools/transcript_edit.py init
+# from words/ref6.json. One sentence per line: time, then the speech.
+# Wrap words in [[double brackets]] to CUT them. Remove the brackets to restore them.
+# Do not add, delete, reorder or retype words; render checks the text.
+
+00:00.00 | your anchor to feeling like you're at home.
+00:04.95 | I have a few things from home that remind me of some of my family and loved ones and I have some significant items from places that I'm affiliated with as well.
+00:13.61 | There is definitely a Scripps Institution of Ocean....................................
+00:16.59 | as well as some other items from San Diego.
+00:18.69 | So stay tuned to look out for those.
+00:25.25 | About it.
+00:25.99 | Congratulations on your upcoming trip on the 25th and hopefully we'll be able to talk to you again perhaps when you're on the space station.
+00:32.73 | Have a great trip.
+00:34.25 | That would be wonderful.
+00:35.41 | Thank you very much.
+01:07.54 | Thank you.

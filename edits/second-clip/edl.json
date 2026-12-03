@@ -1,0 +1,714 @@
+{
+  "version": "second-clip",
+  "clip": {
+    "name": "ref6",
+    "source": "refs/ref6.mp4",
+    "words": "words/ref6.json",
+    "edit": "transcripts/ref6.edit.txt"
+  },
+  "style": "styles/live-shot-plain.json",
+  "style_version": 2,
+  "frame": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "note": "landscape, same as source; no crop or scale"
+  },
+  "words": {
+    "total": 106,
+    "kept": 106,
+    "cut": 0
+  },
+  "bracketed_lines": [],
+  "rules_applied": [
+    {
+      "id": "caption-min-size",
+      "effect": "font 50.4 px; floor 48.6 px (0.09 x 540); style value kept"
+    },
+    {
+      "id": "card-text-size",
+      "effect": "name 115.2 px (floor 108.0); subtitle 36.4 px (floor 35.1)"
+    },
+    {
+      "id": "caption-backing-box",
+      "effect": "box #000000 at opacity 0.6, padding 6 px on every caption; band #0B1F3A differs from the box"
+    },
+    {
+      "id": "caption-inside-frame",
+      "effect": "box bottom 6 px above the frame bottom (minimum 6)"
+    },
+    {
+      "id": "fade-out-last-second",
+      "effect": "1 s fade of picture and sound at the end"
+    },
+    {
+      "id": "card-text-clear-of-portrait",
+      "effect": "text right margin 380 px (portrait 340 px + gap)"
+    },
+    {
+      "id": "caption-clear-of-name-patch",
+      "effect": "patch median box [483, 438, 594, 493], bottom (90th percentile) y=495.0, found in 11 of 12 samples; at peak zoom 1.05 the bottom is at y=506.25; caption box top at y=471.6; picture scale 0.88 leaves a 26.1 px gap (clearance 25 px)"
+    }
+  ],
+  "name_patch": {
+    "window_px": [
+      442,
+      405,
+      624,
+      513
+    ],
+    "luma_threshold": 150,
+    "samples": [
+      {
+        "source_s": 0.98,
+        "box": [
+          484,
+          446,
+          595,
+          500
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 5.2,
+        "box": [
+          483,
+          436,
+          595,
+          489
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 7.67,
+        "box": [
+          473,
+          435,
+          586,
+          489
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 9.73,
+        "box": [
+          481,
+          441,
+          593,
+          494
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 14.1,
+        "box": [
+          483,
+          437,
+          594,
+          491
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 16.9,
+        "box": [
+          477,
+          431,
+          588,
+          485
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 19.57,
+        "box": [
+          478,
+          438,
+          589,
+          493
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 26.16,
+        "box": [
+          484,
+          441,
+          595,
+          495
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 29.76,
+        "box": [
+          483,
+          440,
+          593,
+          494
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 31.45,
+        "box": [
+          483,
+          440,
+          594,
+          494
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 34.83,
+        "box": [
+          484,
+          436,
+          594,
+          489
+        ],
+        "rejected_not_tag_sized": null
+      },
+      {
+        "source_s": 67.877,
+        "box": null,
+        "rejected_not_tag_sized": [
+          442,
+          405,
+          623,
+          488
+        ]
+      }
+    ],
+    "found_in": 11,
+    "sampled": 12,
+    "clearance_px": 25,
+    "median_box": [
+      483,
+      438,
+      594,
+      493
+    ],
+    "bottom_p90": 495.0,
+    "zoom_peak": 1.05,
+    "patch_bottom_at_peak_zoom": 506.25,
+    "caption_box_top": 471.6,
+    "picture_scale": 0.88,
+    "gap_px_after_scale": 26.1
+  },
+  "params": {
+    "pause_keep_s": {
+      "value": 0.4,
+      "status": "CHOSEN"
+    },
+    "gap_max_s": {
+      "value": 0.8,
+      "status": "CHOSEN"
+    },
+    "long_break_min_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "loudness_target_lufs": {
+      "value": -24.0,
+      "status": "CHOSEN"
+    },
+    "true_peak_ceiling_dbfs": {
+      "value": -1.0,
+      "status": "CHOSEN"
+    },
+    "words_per_chunk": {
+      "value": 4,
+      "status": "CHOSEN"
+    },
+    "chunk_seconds": {
+      "value": 2.0,
+      "status": "CHOSEN"
+    },
+    "chunk_breaks_at_pause_s": {
+      "value": 0.5,
+      "status": "CHOSEN"
+    },
+    "font_px": {
+      "value": 50.4,
+      "status": "CHOSEN"
+    },
+    "punch_in_enabled": {
+      "value": true,
+      "status": "CHOSEN"
+    },
+    "punch_in_scale": {
+      "value": 1.05,
+      "status": "CHOSEN"
+    },
+    "punch_in_hold_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "punch_in_ramp_s": {
+      "value": 3.0,
+      "status": "CHOSEN"
+    },
+    "punch_in_every_s": {
+      "value": 30.0,
+      "status": "CHOSEN"
+    },
+    "card_duration_s": {
+      "value": 2.8,
+      "status": "MEASURED"
+    },
+    "card_name": {
+      "value": "Jessica Meir",
+      "status": "CHOSEN (clip file refs/ref6.mp4 subject)"
+    },
+    "card_subtitle": {
+      "value": "NASA astronaut, live interview, September 2019",
+      "status": "CHOSEN (clip file refs/ref6.mp4 subject)"
+    },
+    "card_background": {
+      "value": "#0B1F3A",
+      "status": "CHOSEN"
+    },
+    "card_portrait_source_s": {
+      "value": 20.0,
+      "status": "CHOSEN (clip file refs/ref6.mp4 subject)"
+    },
+    "caption_bottom_px": {
+      "value": 12,
+      "status": "CHOSEN"
+    },
+    "caption_colour": {
+      "value": "FFFFFF",
+      "status": "CHOSEN"
+    },
+    "caption_outline_px": {
+      "value": 3,
+      "status": "CHOSEN"
+    },
+    "caption_outline_colour": {
+      "value": "000000",
+      "status": "CHOSEN"
+    },
+    "caption_box_colour": {
+      "value": "000000",
+      "status": "CHOSEN (rule caption-backing-box)"
+    },
+    "caption_box_opacity": {
+      "value": 0.6,
+      "status": "CHOSEN (rule caption-backing-box)"
+    },
+    "caption_box_padding_px": {
+      "value": 6,
+      "status": "CHOSEN (rule caption-backing-box)"
+    },
+    "picture_band_colour": {
+      "value": "0B1F3A",
+      "status": "CHOSEN"
+    },
+    "picture_scale": {
+      "value": 0.88,
+      "status": "DERIVED (rule caption-clear-of-name-patch, this clip)"
+    },
+    "fade_out_s": {
+      "value": 1.0,
+      "status": "CHOSEN (rule fade-out-last-second)"
+    },
+    "card_portrait_w_px": {
+      "value": 340,
+      "status": "CHOSEN (rule card-text-clear-of-portrait)"
+    },
+    "card_text_margin_r_px": {
+      "value": 380,
+      "status": "CHOSEN (rule card-text-clear-of-portrait: portrait width + gap)"
+    },
+    "card_wrap": {
+      "value": 0,
+      "status": "CHOSEN (rule card-text-clear-of-portrait)"
+    },
+    "card_name_px": {
+      "value": 115.2,
+      "status": "CHOSEN"
+    },
+    "card_sub_px": {
+      "value": 36.4,
+      "status": "CHOSEN"
+    },
+    "silence_db": {
+      "value": -35.0,
+      "status": "CHOSEN in tools/style.py, reused"
+    },
+    "min_silence_s": {
+      "value": 0.25,
+      "status": "CHOSEN in tools/style.py"
+    },
+    "snap_max_s": {
+      "value": 0.5,
+      "status": "CHOSEN"
+    },
+    "margin_s": {
+      "value": 0.05,
+      "status": "CHOSEN"
+    },
+    "fade_s": {
+      "value": 0.008,
+      "status": "CHOSEN"
+    },
+    "loudnorm_lra": {
+      "value": 11.0,
+      "status": "CHOSEN (default; style has no target)"
+    },
+    "caption_min_s": {
+      "value": 0.6,
+      "status": "CHOSEN"
+    },
+    "patch_min_pixels": {
+      "value": 20,
+      "status": "CHOSEN (tool)"
+    }
+  },
+  "captions": [
+    {
+      "n": 1,
+      "start_s": 2.8,
+      "end_s": 4.76,
+      "words": 4,
+      "on_screen_s": 1.96,
+      "text": "your anchor to feeling"
+    },
+    {
+      "n": 2,
+      "start_s": 4.76,
+      "end_s": 5.6,
+      "words": 4,
+      "on_screen_s": 0.84,
+      "text": "like you're at home."
+    },
+    {
+      "n": 3,
+      "start_s": 6.75,
+      "end_s": 7.25,
+      "words": 4,
+      "on_screen_s": 0.5,
+      "text": "I have a few"
+    },
+    {
+      "n": 4,
+      "start_s": 7.25,
+      "end_s": 8.11,
+      "words": 4,
+      "on_screen_s": 0.86,
+      "text": "things from home that"
+    },
+    {
+      "n": 5,
+      "start_s": 8.11,
+      "end_s": 8.99,
+      "words": 4,
+      "on_screen_s": 0.88,
+      "text": "remind me of some"
+    },
+    {
+      "n": 6,
+      "start_s": 8.99,
+      "end_s": 9.95,
+      "words": 4,
+      "on_screen_s": 0.96,
+      "text": "of my family and"
+    },
+    {
+      "n": 7,
+      "start_s": 9.95,
+      "end_s": 10.87,
+      "words": 4,
+      "on_screen_s": 0.92,
+      "text": "loved ones and I"
+    },
+    {
+      "n": 8,
+      "start_s": 10.87,
+      "end_s": 12.19,
+      "words": 4,
+      "on_screen_s": 1.32,
+      "text": "have some significant items"
+    },
+    {
+      "n": 9,
+      "start_s": 12.19,
+      "end_s": 13.23,
+      "words": 4,
+      "on_screen_s": 1.04,
+      "text": "from places that I'm"
+    },
+    {
+      "n": 10,
+      "start_s": 13.23,
+      "end_s": 14.97,
+      "words": 4,
+      "on_screen_s": 1.74,
+      "text": "affiliated with as well."
+    },
+    {
+      "n": 11,
+      "start_s": 15.41,
+      "end_s": 16.39,
+      "words": 4,
+      "on_screen_s": 0.98,
+      "text": "There is definitely a"
+    },
+    {
+      "n": 12,
+      "start_s": 16.39,
+      "end_s": 18.39,
+      "words": 4,
+      "on_screen_s": 2.0,
+      "text": "Scripps Institution of Ocean...................................."
+    },
+    {
+      "n": 13,
+      "start_s": 18.39,
+      "end_s": 19.01,
+      "words": 4,
+      "on_screen_s": 0.62,
+      "text": "as well as some"
+    },
+    {
+      "n": 14,
+      "start_s": 19.01,
+      "end_s": 19.91,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "other items from San"
+    },
+    {
+      "n": 15,
+      "start_s": 19.91,
+      "end_s": 21.11,
+      "words": 4,
+      "on_screen_s": 1.2,
+      "text": "Diego. So stay tuned"
+    },
+    {
+      "n": 16,
+      "start_s": 21.11,
+      "end_s": 21.63,
+      "words": 4,
+      "on_screen_s": 0.52,
+      "text": "to look out for"
+    },
+    {
+      "n": 17,
+      "start_s": 21.63,
+      "end_s": 22.23,
+      "words": 1,
+      "on_screen_s": 0.6,
+      "text": "those."
+    },
+    {
+      "n": 18,
+      "start_s": 27.05,
+      "end_s": 28.87,
+      "words": 4,
+      "on_screen_s": 1.82,
+      "text": "About it. Congratulations on"
+    },
+    {
+      "n": 19,
+      "start_s": 28.87,
+      "end_s": 29.81,
+      "words": 4,
+      "on_screen_s": 0.94,
+      "text": "your upcoming trip on"
+    },
+    {
+      "n": 20,
+      "start_s": 29.81,
+      "end_s": 31.17,
+      "words": 4,
+      "on_screen_s": 1.36,
+      "text": "the 25th and hopefully"
+    },
+    {
+      "n": 21,
+      "start_s": 31.17,
+      "end_s": 31.95,
+      "words": 4,
+      "on_screen_s": 0.78,
+      "text": "we'll be able to"
+    },
+    {
+      "n": 22,
+      "start_s": 31.95,
+      "end_s": 32.69,
+      "words": 4,
+      "on_screen_s": 0.74,
+      "text": "talk to you again"
+    },
+    {
+      "n": 23,
+      "start_s": 32.69,
+      "end_s": 33.81,
+      "words": 4,
+      "on_screen_s": 1.12,
+      "text": "perhaps when you're on"
+    },
+    {
+      "n": 24,
+      "start_s": 33.81,
+      "end_s": 34.71,
+      "words": 4,
+      "on_screen_s": 0.9,
+      "text": "the space station. Have"
+    },
+    {
+      "n": 25,
+      "start_s": 34.71,
+      "end_s": 35.31,
+      "words": 3,
+      "on_screen_s": 0.6,
+      "text": "a great trip."
+    },
+    {
+      "n": 26,
+      "start_s": 36.05,
+      "end_s": 37.21,
+      "words": 4,
+      "on_screen_s": 1.16,
+      "text": "That would be wonderful."
+    },
+    {
+      "n": 27,
+      "start_s": 37.21,
+      "end_s": 38.05,
+      "words": 4,
+      "on_screen_s": 0.84,
+      "text": "Thank you very much."
+    },
+    {
+      "n": 28,
+      "start_s": 69.377,
+      "end_s": 69.977,
+      "words": 2,
+      "on_screen_s": 0.6,
+      "text": "Thank you."
+    }
+  ],
+  "zooms": [
+    {
+      "start_output_s": 33.81,
+      "ramp_in_end_output_s": 36.81,
+      "hold_end_output_s": 39.81,
+      "end_output_s": 42.81,
+      "scale_at_top": 1.05,
+      "start_content_s": 31.01
+    },
+    {
+      "start_output_s": 69.377,
+      "ramp_in_end_output_s": 72.377,
+      "hold_end_output_s": 75.377,
+      "end_output_s": 78.377,
+      "scale_at_top": 1.05,
+      "start_content_s": 66.577
+    }
+  ],
+  "card": {
+    "duration_s": 2.8,
+    "name": "Jessica Meir",
+    "subtitle": "NASA astronaut, live interview, September 2019",
+    "background": "#0B1F3A",
+    "portrait_from_source_s": 20.0
+  },
+  "frames": [
+    {
+      "name": "card",
+      "time_s": 1.4,
+      "file": "frames/card.png"
+    },
+    {
+      "name": "caption",
+      "time_s": 21.93,
+      "file": "frames/caption.png"
+    },
+    {
+      "name": "zoom_mid",
+      "time_s": 38.31,
+      "file": "frames/zoom_mid.png"
+    },
+    {
+      "name": "end",
+      "time_s": 91.7,
+      "file": "frames/end.png"
+    }
+  ],
+  "removed": [
+    {
+      "start": 3.215,
+      "end": 4.194,
+      "reason": "pause"
+    }
+  ],
+  "pauses": [
+    {
+      "where": "inside a kept run",
+      "start": 3.015,
+      "end": 4.394,
+      "measured_s": 1.379,
+      "kept_s": 0.4,
+      "action": "shortened"
+    }
+  ],
+  "long_breaks_left": [
+    {
+      "where": "inside a kept run",
+      "start": 20.256,
+      "end": 24.165,
+      "measured_s": 3.909,
+      "action": "left as is"
+    },
+    {
+      "where": "inside a kept run",
+      "start": 36.381,
+      "end": 67.577,
+      "measured_s": 31.196,
+      "action": "left as is"
+    }
+  ],
+  "pauses_left_alone_at_or_under_gap_max": 5,
+  "pieces": [
+    {
+      "start_frame": 0,
+      "end_frame": 48,
+      "start_s": 0.0,
+      "end_s": 3.2,
+      "duration_s": 3.2
+    },
+    {
+      "start_frame": 63,
+      "end_frame": 1350,
+      "start_s": 4.2,
+      "end_s": 90.0,
+      "duration_s": 85.8
+    }
+  ],
+  "expected_duration_s": 91.8,
+  "source_duration_s": 90.0,
+  "removed_s": 1.0,
+  "output": {
+    "path": "render.mp4",
+    "duration_s": 91.8,
+    "integrated_lufs": -24.0,
+    "true_peak_dbfs": -8.4,
+    "loudness_range_lu": 11.1,
+    "loudnorm_measured": {
+      "input_i": "-16.96",
+      "input_tp": "-1.32",
+      "input_lra": "9.70",
+      "input_thresh": "-28.11",
+      "output_i": "-23.92",
+      "output_tp": "-8.41",
+      "output_lra": "6.90",
+      "output_thresh": "-34.88",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.08"
+    }
+  }
+}

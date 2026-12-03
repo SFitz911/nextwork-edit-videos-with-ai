@@ -1,0 +1,761 @@
+{
+ "cut_threshold": 0.3,
+ "silence_db": -35.0,
+ "refs": {
+  "ref1": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -24.5,
+    "loudness_range_lu": 3.5,
+    "true_peak_dbfs": -0.4
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -44.29,
+    "pause_rms_p90_dbfs": -43.962,
+    "pause_count_measured": 2,
+    "speech_word_rms_median_dbfs": -25.45,
+    "floor_p5_0p5s_dbfs": -45.962,
+    "floor_p50_0p5s_dbfs": -25.64
+   },
+   "cuts": {
+    "count": 1,
+    "per_min": 0.67,
+    "times_s": [
+     2.8
+    ],
+    "count_by_threshold": {
+     "0.2": 1,
+     "0.3": 1,
+     "0.4": 1
+    }
+   },
+   "shots": {
+    "count": 2,
+    "lengths_s": [
+     2.8,
+     87.2
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 2,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.0,
+     1.0
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 2.8,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     },
+     {
+      "t0": 2.8,
+      "t1": 90.0,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 2,
+    "count_at_alt": 16,
+    "median_at_primary_s": 0.279,
+    "median_at_alt_s": 0.436,
+    "p90_at_alt_s": 0.717
+   },
+   "words": {
+    "words": 232,
+    "first_word_start_s": 13.97,
+    "last_word_end_s": 89.97,
+    "tail_after_speech_s": 0.03,
+    "speaking_span_s": 76.0,
+    "speech_time_s": 75.44,
+    "words_per_min_speech": 184.5,
+    "words_per_min_span": 183.2,
+    "pause_count": 2,
+    "pause_per_min": 1.58,
+    "pause_median_s": 0.279,
+    "pause_p75_s": 0.292,
+    "pause_p90_s": 0.3,
+    "pause_max_s": 0.305,
+    "pause_count_over": {
+     "0.3": 1,
+     "0.5": 0,
+     "0.8": 0
+    },
+    "long_breaks": [],
+    "word_timestamp_gap_zero_share": 0.952,
+    "phrases": {
+     "0.3": {
+      "count": 1,
+      "words_median": 232,
+      "words_mean": 232,
+      "words_p90": 232.0,
+      "words_max": 232
+     },
+     "0.5": {
+      "count": 1,
+      "words_median": 232,
+      "words_mean": 232,
+      "words_p90": 232.0,
+      "words_max": 232
+     },
+     "0.8": {
+      "count": 1,
+      "words_median": 232,
+      "words_mean": 232,
+      "words_p90": 232.0,
+      "words_max": 232
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "like": 1,
+     "so": 3
+    }
+   }
+  },
+  "ref2": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -24.3,
+    "loudness_range_lu": 3.3,
+    "true_peak_dbfs": -3.9
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -47.9,
+    "pause_rms_p90_dbfs": -46.898,
+    "pause_count_measured": 9,
+    "speech_word_rms_median_dbfs": -24.59,
+    "floor_p5_0p5s_dbfs": -29.246,
+    "floor_p50_0p5s_dbfs": -24.375
+   },
+   "cuts": {
+    "count": 0,
+    "per_min": 0.0,
+    "times_s": [],
+    "count_by_threshold": {
+     "0.2": 0,
+     "0.3": 0,
+     "0.4": 0
+    }
+   },
+   "shots": {
+    "count": 1,
+    "lengths_s": [
+     90.0
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 1,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.015
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 90.0,
+      "scale": 1.015,
+      "fit_gain": 0.131
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 9,
+    "count_at_alt": 18,
+    "median_at_primary_s": 0.459,
+    "median_at_alt_s": 0.405,
+    "p90_at_alt_s": 0.742
+   },
+   "words": {
+    "words": 183,
+    "first_word_start_s": 0.0,
+    "last_word_end_s": 89.79,
+    "tail_after_speech_s": 0.21,
+    "speaking_span_s": 89.79,
+    "speech_time_s": 84.53,
+    "words_per_min_speech": 129.9,
+    "words_per_min_span": 122.3,
+    "pause_count": 9,
+    "pause_per_min": 6.01,
+    "pause_median_s": 0.459,
+    "pause_p75_s": 0.485,
+    "pause_p90_s": 1.127,
+    "pause_max_s": 1.266,
+    "pause_count_over": {
+     "0.3": 9,
+     "0.5": 2,
+     "0.8": 2
+    },
+    "long_breaks": [],
+    "word_timestamp_gap_zero_share": 0.912,
+    "phrases": {
+     "0.3": {
+      "count": 2,
+      "words_median": 91.5,
+      "words_mean": 91.5,
+      "words_p90": 122.3,
+      "words_max": 130
+     },
+     "0.5": {
+      "count": 2,
+      "words_median": 91.5,
+      "words_mean": 91.5,
+      "words_p90": 122.3,
+      "words_max": 130
+     },
+     "0.8": {
+      "count": 2,
+      "words_median": 91.5,
+      "words_mean": 91.5,
+      "words_p90": 122.3,
+      "words_max": 130
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "so": 4,
+     "like": 1
+    }
+   }
+  },
+  "ref3": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -22.3,
+    "loudness_range_lu": 3.3,
+    "true_peak_dbfs": -0.7
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -47.06,
+    "pause_rms_p90_dbfs": -46.824,
+    "pause_count_measured": 13,
+    "speech_word_rms_median_dbfs": -23.28,
+    "floor_p5_0p5s_dbfs": -30.017,
+    "floor_p50_0p5s_dbfs": -22.595
+   },
+   "cuts": {
+    "count": 0,
+    "per_min": 0.0,
+    "times_s": [],
+    "count_by_threshold": {
+     "0.2": 0,
+     "0.3": 0,
+     "0.4": 0
+    }
+   },
+   "shots": {
+    "count": 1,
+    "lengths_s": [
+     90.0
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 1,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.0
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 90.0,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 13,
+    "count_at_alt": 19,
+    "median_at_primary_s": 0.383,
+    "median_at_alt_s": 0.401,
+    "p90_at_alt_s": 0.647
+   },
+   "words": {
+    "words": 172,
+    "first_word_start_s": 0.0,
+    "last_word_end_s": 89.98,
+    "tail_after_speech_s": 0.02,
+    "speaking_span_s": 89.98,
+    "speech_time_s": 84.46,
+    "words_per_min_speech": 122.2,
+    "words_per_min_span": 114.7,
+    "pause_count": 13,
+    "pause_per_min": 8.67,
+    "pause_median_s": 0.383,
+    "pause_p75_s": 0.467,
+    "pause_p90_s": 0.571,
+    "pause_max_s": 0.87,
+    "pause_count_over": {
+     "0.3": 10,
+     "0.5": 3,
+     "0.8": 1
+    },
+    "long_breaks": [],
+    "word_timestamp_gap_zero_share": 0.912,
+    "phrases": {
+     "0.3": {
+      "count": 5,
+      "words_median": 19,
+      "words_mean": 34.4,
+      "words_p90": 64.4,
+      "words_max": 78
+     },
+     "0.5": {
+      "count": 2,
+      "words_median": 86.0,
+      "words_mean": 86,
+      "words_p90": 92.4,
+      "words_max": 94
+     },
+     "0.8": {
+      "count": 1,
+      "words_median": 172,
+      "words_mean": 172,
+      "words_p90": 172.0,
+      "words_max": 172
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "so": 3
+    }
+   }
+  },
+  "ref4": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -27.2,
+    "loudness_range_lu": 4.3,
+    "true_peak_dbfs": -3.6
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -52.135,
+    "pause_rms_p90_dbfs": -48.875,
+    "pause_count_measured": 16,
+    "speech_word_rms_median_dbfs": -27.98,
+    "floor_p5_0p5s_dbfs": -84.517,
+    "floor_p50_0p5s_dbfs": -28.365
+   },
+   "cuts": {
+    "count": 1,
+    "per_min": 0.67,
+    "times_s": [
+     86.47
+    ],
+    "count_by_threshold": {
+     "0.2": 1,
+     "0.3": 1,
+     "0.4": 1
+    }
+   },
+   "shots": {
+    "count": 2,
+    "lengths_s": [
+     86.47,
+     3.53
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 2,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.0,
+     1.0
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 86.467,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     },
+     {
+      "t0": 86.467,
+      "t1": 90.0,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 16,
+    "count_at_alt": 26,
+    "median_at_primary_s": 0.368,
+    "median_at_alt_s": 0.376,
+    "p90_at_alt_s": 0.91
+   },
+   "words": {
+    "words": 193,
+    "first_word_start_s": 0.0,
+    "last_word_end_s": 77.84,
+    "tail_after_speech_s": 12.16,
+    "speaking_span_s": 77.84,
+    "speech_time_s": 70.12,
+    "words_per_min_speech": 165.2,
+    "words_per_min_span": 148.8,
+    "pause_count": 16,
+    "pause_per_min": 12.33,
+    "pause_median_s": 0.368,
+    "pause_p75_s": 0.525,
+    "pause_p90_s": 0.892,
+    "pause_max_s": 1.211,
+    "pause_count_over": {
+     "0.3": 10,
+     "0.5": 4,
+     "0.8": 4
+    },
+    "long_breaks": [],
+    "word_timestamp_gap_zero_share": 0.948,
+    "phrases": {
+     "0.3": {
+      "count": 6,
+      "words_median": 18.5,
+      "words_mean": 32.17,
+      "words_p90": 73.5,
+      "words_max": 84
+     },
+     "0.5": {
+      "count": 4,
+      "words_median": 39.0,
+      "words_mean": 48.25,
+      "words_p90": 95.2,
+      "words_max": 109
+     },
+     "0.8": {
+      "count": 4,
+      "words_median": 39.0,
+      "words_mean": 48.25,
+      "words_p90": 95.2,
+      "words_max": 109
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "well": 1,
+     "actually": 1,
+     "like": 1
+    }
+   }
+  },
+  "ref5": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -23.7,
+    "loudness_range_lu": 10.2,
+    "true_peak_dbfs": -1.5
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -54.82,
+    "pause_rms_p90_dbfs": -49.545,
+    "pause_count_measured": 12,
+    "speech_word_rms_median_dbfs": -25.63,
+    "floor_p5_0p5s_dbfs": -55.691,
+    "floor_p50_0p5s_dbfs": -24.85
+   },
+   "cuts": {
+    "count": 1,
+    "per_min": 0.67,
+    "times_s": [
+     80.13
+    ],
+    "count_by_threshold": {
+     "0.2": 1,
+     "0.3": 1,
+     "0.4": 1
+    }
+   },
+   "shots": {
+    "count": 2,
+    "lengths_s": [
+     80.13,
+     9.87
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 2,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.0,
+     1.0
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 80.133,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     },
+     {
+      "t0": 80.133,
+      "t1": 90.0,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 12,
+    "count_at_alt": 11,
+    "median_at_primary_s": 0.47,
+    "median_at_alt_s": 0.512,
+    "p90_at_alt_s": 2.88
+   },
+   "words": {
+    "words": 103,
+    "first_word_start_s": 32.02,
+    "last_word_end_s": 89.98,
+    "tail_after_speech_s": 0.02,
+    "speaking_span_s": 57.96,
+    "speech_time_s": 46.44,
+    "words_per_min_speech": 133.1,
+    "words_per_min_span": 106.6,
+    "pause_count": 12,
+    "pause_per_min": 12.42,
+    "pause_median_s": 0.47,
+    "pause_p75_s": 0.998,
+    "pause_p90_s": 2.778,
+    "pause_max_s": 2.904,
+    "pause_count_over": {
+     "0.3": 9,
+     "0.5": 6,
+     "0.8": 3
+    },
+    "long_breaks": [
+     {
+      "start_s": 80.69,
+      "dur_s": 5.24
+     }
+    ],
+    "word_timestamp_gap_zero_share": 0.912,
+    "phrases": {
+     "0.3": {
+      "count": 2,
+      "words_median": 51.5,
+      "words_mean": 51.5,
+      "words_p90": 91.9,
+      "words_max": 102
+     },
+     "0.5": {
+      "count": 2,
+      "words_median": 51.5,
+      "words_mean": 51.5,
+      "words_p90": 91.9,
+      "words_max": 102
+     },
+     "0.8": {
+      "count": 2,
+      "words_median": 51.5,
+      "words_mean": 51.5,
+      "words_p90": 91.9,
+      "words_max": 102
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "so": 1
+    }
+   }
+  },
+  "ref6": {
+   "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 15.0,
+    "duration_s": 90.0
+   },
+   "loudness": {
+    "integrated_lufs": -16.9,
+    "loudness_range_lu": 10.3,
+    "true_peak_dbfs": -1.3
+   },
+   "audio": {
+    "pause_rms_median_dbfs": -47.45,
+    "pause_rms_p90_dbfs": -47.193,
+    "pause_count_measured": 4,
+    "speech_word_rms_median_dbfs": -18.01,
+    "floor_p5_0p5s_dbfs": -120.0,
+    "floor_p50_0p5s_dbfs": -84.1
+   },
+   "cuts": {
+    "count": 2,
+    "per_min": 1.33,
+    "times_s": [
+     39.67,
+     84.73
+    ],
+    "count_by_threshold": {
+     "0.2": 2,
+     "0.3": 2,
+     "0.4": 2
+    }
+   },
+   "shots": {
+    "count": 3,
+    "lengths_s": [
+     39.67,
+     45.07,
+     5.27
+    ]
+   },
+   "zoom_within_shot": {
+    "shots_fitted": 3,
+    "punch_in_count": 0,
+    "punch_out_count": 0,
+    "scales": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "per_shot": [
+     {
+      "t0": 0.0,
+      "t1": 39.667,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     },
+     {
+      "t0": 39.667,
+      "t1": 84.733,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     },
+     {
+      "t0": 84.733,
+      "t1": 90.0,
+      "scale": 1.0,
+      "fit_gain": 0.0
+     }
+    ]
+   },
+   "pauses_check": {
+    "alt_threshold_db": -30.0,
+    "primary_threshold_db": -35.0,
+    "count_at_primary": 4,
+    "count_at_alt": 5,
+    "median_at_primary_s": 0.52,
+    "median_at_alt_s": 0.62,
+    "p90_at_alt_s": 0.865
+   },
+   "words": {
+    "words": 106,
+    "first_word_start_s": 0.0,
+    "last_word_end_s": 68.08,
+    "tail_after_speech_s": 21.92,
+    "speaking_span_s": 68.08,
+    "speech_time_s": 66.06,
+    "words_per_min_speech": 96.3,
+    "words_per_min_span": 93.4,
+    "pause_count": 4,
+    "pause_per_min": 3.53,
+    "pause_median_s": 0.52,
+    "pause_p75_s": 0.606,
+    "pause_p90_s": 0.676,
+    "pause_max_s": 0.722,
+    "pause_count_over": {
+     "0.3": 3,
+     "0.5": 2,
+     "0.8": 0
+    },
+    "long_breaks": [
+     {
+      "start_s": 20.26,
+      "dur_s": 3.91
+     },
+     {
+      "start_s": 36.38,
+      "dur_s": 31.2
+     }
+    ],
+    "word_timestamp_gap_zero_share": 0.933,
+    "phrases": {
+     "0.3": {
+      "count": 3,
+      "words_median": 10,
+      "words_mean": 35.33,
+      "words_p90": 72.4,
+      "words_max": 88
+     },
+     "0.5": {
+      "count": 3,
+      "words_median": 10,
+      "words_mean": 35.33,
+      "words_p90": 72.4,
+      "words_max": 88
+     },
+     "0.8": {
+      "count": 1,
+      "words_median": 106,
+      "words_mean": 106,
+      "words_p90": 106.0,
+      "words_max": 106
+     }
+    },
+    "fillers_found": {},
+    "filler_per_min": 0.0,
+    "discourse_found": {
+     "like": 1,
+     "well": 2,
+     "so": 1
+    }
+   }
+  }
+ },
+ "contact_sheets": {
+  "ref1": "analysis/sheets/dense_ref1.png",
+  "ref2": "analysis/sheets/dense_ref2.png",
+  "ref3": "analysis/sheets/dense_ref3.png",
+  "ref4": "analysis/sheets/dense_ref4.png",
+  "ref5": "analysis/sheets/dense_ref5.png",
+  "ref6": "analysis/sheets/dense_ref6.png"
+ }
+}

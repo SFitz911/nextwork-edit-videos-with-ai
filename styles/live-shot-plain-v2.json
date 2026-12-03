@@ -1,0 +1,569 @@
+{
+  "name": "Live Shot Plain v2",
+  "slug": "live-shot-plain-v2",
+  "built_from": {
+    "references": [
+      "refs/ref1.mp4",
+      "refs/ref2.mp4",
+      "refs/ref3.mp4",
+      "refs/ref4.mp4",
+      "refs/ref5.mp4",
+      "refs/ref6.mp4"
+    ],
+    "word_timings": [
+      "words/ref1.json",
+      "words/ref2.json",
+      "words/ref3.json",
+      "words/ref4.json",
+      "words/ref5.json",
+      "words/ref6.json"
+    ],
+    "measured_by": "tools/style.py measure",
+    "tags": "MEASURED = computed from the references; CHOSEN = my decision (see the .md)"
+  },
+  "frame": {
+    "width": {
+      "value": 960,
+      "status": "MEASURED",
+      "unit": "px",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "same in all six refs"
+    },
+    "height": {
+      "value": 540,
+      "status": "MEASURED",
+      "unit": "px",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "same in all six refs"
+    },
+    "fps": {
+      "value": 15.0,
+      "status": "MEASURED",
+      "unit": "fps",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "same in all six refs"
+    },
+    "picture_band_colour": {
+      "value": "0B1F3A",
+      "status": "CHOSEN",
+      "note": "hex colour of the band below the picture; the card background, so the caption box reads as a darker panel (black on black was invisible)"
+    },
+    "picture_scale_for_captions": {
+      "value": 0.88,
+      "status": "CHOSEN",
+      "note": "picture shrunk to 88% and top-aligned, black band below: at full size the name patch ends at y=496 (507 at the 1.05 punch-in) and no 50 px caption fits beneath it",
+      "unit": "ratio"
+    }
+  },
+  "caption": {
+    "words_per_chunk": {
+      "value": 4,
+      "status": "CHOSEN",
+      "unit": "words",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "MEASURED speaking pace 2.192 words/s (median of refs) x CHOSEN 2.0 s on screen = 4.4, capped at 7"
+    },
+    "chunk_seconds": {
+      "value": 2.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "how long one caption sits on screen"
+    },
+    "chunk_breaks_at_pause_s": {
+      "value": 0.5,
+      "status": "CHOSEN",
+      "unit": "s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "MEASURED: at this pause length the refs go a median of 68.75 words between pauses, so the word cap, not the pause, usually ends a caption"
+    },
+    "speaking_pace_wps": {
+      "value": 2.192,
+      "status": "MEASURED",
+      "unit": "words/s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "per_ref": {
+        "ref1": 3.075,
+        "ref2": 2.165,
+        "ref3": 2.037,
+        "ref4": 2.753,
+        "ref5": 2.218,
+        "ref6": 1.605
+      }
+    },
+    "position": {
+      "value": "lower third, centred; bottom edge set by bottom_margin_px",
+      "status": "CHOSEN",
+      "note": "feedback 00:05: move below the NASA name patch"
+    },
+    "font_px": {
+      "value": 50.4,
+      "status": "CHOSEN",
+      "note": "feedback 00:05: 1.4 x the v1 caption size (36 px)",
+      "unit": "px"
+    },
+    "colour": {
+      "value": "#FFFFFF text, 3 px #000000 outline",
+      "status": "CHOSEN",
+      "note": "nothing measured"
+    },
+    "max_words": {
+      "value": 7,
+      "status": "CHOSEN",
+      "unit": "words"
+    },
+    "bottom_margin_px": {
+      "value": 12,
+      "status": "CHOSEN",
+      "note": "MarginV. libass draws the box padding (6 px) outside this margin, so the box bottom lands about 6 px above the frame bottom. First try was 6 px: the box touched the frame edge (y=539 of 540). The patch ends at y=496 (MEASURED on raw)",
+      "unit": "px"
+    },
+    "box_colour": {
+      "value": "000000",
+      "status": "CHOSEN",
+      "note": "feedback 00:05: semi-transparent dark box behind captions"
+    },
+    "box_opacity": {
+      "value": 0.6,
+      "status": "CHOSEN",
+      "note": "box is 60% opaque black",
+      "unit": "ratio"
+    },
+    "box_padding_px": {
+      "value": 6,
+      "status": "CHOSEN",
+      "note": "padding around the caption text inside the box",
+      "unit": "px"
+    }
+  },
+  "zoom": {
+    "cut_times_s": {
+      "value": {
+        "ref1": [
+          2.8
+        ],
+        "ref2": [],
+        "ref3": [],
+        "ref4": [
+          86.47
+        ],
+        "ref5": [
+          80.13
+        ],
+        "ref6": [
+          39.67,
+          84.73
+        ]
+      },
+      "status": "MEASURED",
+      "unit": "s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "scene cuts; each one was checked against the contact sheets: all are graphic boundaries (title card, bumper, lower-third), none join two speaker shots (visual check)"
+    },
+    "cut_rate_per_min_all": {
+      "value": 0.67,
+      "status": "MEASURED",
+      "unit": "cuts/min",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "ffmpeg scene score > 0.3; includes graphic cuts",
+      "per_ref": {
+        "ref1": 0.67,
+        "ref2": 0.0,
+        "ref3": 0.0,
+        "ref4": 0.67,
+        "ref5": 0.67,
+        "ref6": 1.33
+      }
+    },
+    "shot_length_median_s": {
+      "value": 45.07,
+      "status": "MEASURED",
+      "unit": "s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ]
+    },
+    "fitted_scale_per_shot": {
+      "value": [
+        1.0,
+        1.0,
+        1.015,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": "MEASURED",
+      "unit": "ratio",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "whole-image zoom between first and last frame of each shot; 1.0 = none"
+    },
+    "punch_in_count": {
+      "value": 0,
+      "status": "MEASURED",
+      "unit": "punch-ins",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "shots fitted at scale >= 1.02"
+    },
+    "punch_in_enabled": {
+      "value": true,
+      "status": "CHOSEN",
+      "note": "Switched on for v1 at the user's request (slow punch-ins). The refs measured 0 punch-ins, so this departs from the measured Plain default (which was false)."
+    },
+    "punch_in_scale": {
+      "value": 1.05,
+      "status": "CHOSEN",
+      "unit": "ratio",
+      "note": "scale at the top of a punch-in"
+    },
+    "punch_in_hold_s": {
+      "value": 3.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "time held at the top scale, between the two ramps"
+    },
+    "punch_in_ramp_s": {
+      "value": 3.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "time for the ramp in, and the same for the ramp out (slow, linear)"
+    },
+    "punch_in_every_s": {
+      "value": 30.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "a punch-in starts at the first caption start at or after each multiple of this time"
+    }
+  },
+  "cut": {
+    "pause_keep_s": {
+      "value": 0.4,
+      "status": "CHOSEN",
+      "unit": "s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "MEASURED pause median 0.421 s (p75 0.505 s) across the six refs; rounded to 0.05 s"
+    },
+    "gap_max_s": {
+      "value": 0.8,
+      "status": "CHOSEN",
+      "unit": "s",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "MEASURED pause p90 median 0.784 s; largest pause in any ref 2.9 s"
+    },
+    "long_break_min_s": {
+      "value": 3.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "silences this long are treated as graphics or B-roll, not pauses"
+    },
+    "filler_drop": {
+      "value": [
+        "ah",
+        "er",
+        "erm",
+        "hmm",
+        "mm",
+        "uh",
+        "uhm",
+        "um"
+      ],
+      "status": "CHOSEN",
+      "note": "MEASURED filler tokens in the transcripts: 0 across all six refs"
+    },
+    "discourse_words_kept": {
+      "value": [
+        "actually",
+        "like",
+        "so",
+        "well",
+        "yeah"
+      ],
+      "status": "CHOSEN",
+      "note": "not dropped; counted for the report only"
+    }
+  },
+  "card": {
+    "opening_card_seen_in": {
+      "value": [
+        "ref1"
+      ],
+      "status": "MEASURED",
+      "note": "1 of 6 refs (ref1), found by a scene cut in the first 10 s"
+    },
+    "duration_s": {
+      "value": 2.8,
+      "status": "MEASURED",
+      "unit": "s",
+      "from": [
+        "ref1"
+      ],
+      "note": "ref1 opening card ends at the first scene cut, 2.8 s"
+    },
+    "closing_cards_seen_in": {
+      "value": [
+        "ref4",
+        "ref5"
+      ],
+      "status": "MEASURED",
+      "from": [
+        "ref4",
+        "ref5"
+      ],
+      "note": "visual check of the contact sheets: ref4 and ref5 end on a bumper card. ref6's cut at 84.7 s ends its mid-clip lower-third; it is not a closing card"
+    },
+    "text": {
+      "value": "[SERIES / EVENT]  -  [NAME]  -  [DATE]  -  [WILL CONTINUE MOMENTARILY]",
+      "status": "CHOSEN",
+      "note": "ref1's card has four lines: series and event, a name, a date, and 'will continue momentarily'. Structure is measured; the words are a placeholder"
+    },
+    "position": {
+      "value": "full frame: text on the left, portrait on the right, on dark blue",
+      "status": "MEASURED",
+      "from": [
+        "ref1"
+      ],
+      "note": "from the ref1 card frame (visual check)"
+    },
+    "name": {
+      "value": "Jessica Meir",
+      "status": "CHOSEN",
+      "note": "the user's request for v1: her name on the card, replacing the four-line placeholder above"
+    },
+    "subtitle": {
+      "value": "NASA astronaut, live interview, September 2019",
+      "status": "CHOSEN",
+      "note": "one line; the date is the interview date in CREDITS.md (Sept 4, 2019)"
+    },
+    "background": {
+      "value": "#0B1F3A",
+      "status": "CHOSEN",
+      "note": "dark blue, as in the ref1 card (MEASURED as dark blue; this exact hex is CHOSEN)"
+    },
+    "portrait_source_s": {
+      "value": 40.0,
+      "status": "CHOSEN",
+      "unit": "s",
+      "note": "time in raw/meir.mp4 for the still used as the portrait on the card"
+    },
+    "name_px": {
+      "value": 115.2,
+      "status": "CHOSEN",
+      "note": "feedback 00:00: 1.6 x the v1 name size (72 px)",
+      "unit": "px"
+    },
+    "subtitle_px": {
+      "value": 36.4,
+      "status": "CHOSEN",
+      "note": "feedback 00:00: 1.4 x the v1 subtitle size (26 px)",
+      "unit": "px"
+    },
+    "text_margin_right_px": {
+      "value": 380,
+      "status": "CHOSEN",
+      "note": "text stays left of x=580; the portrait starts at x=620 (960 - 340)",
+      "unit": "px"
+    },
+    "wrap": {
+      "value": 0,
+      "status": "CHOSEN",
+      "note": "smart wrap (WrapStyle 0) so long lines break before the portrait; v1 used no wrap (2)"
+    }
+  },
+  "sound": {
+    "loudness_target_lufs": {
+      "value": -24.0,
+      "status": "CHOSEN",
+      "unit": "LUFS",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "MEASURED integrated loudness, median of refs -24.0 LUFS; target set at that median"
+    },
+    "loudness_range_lu": {
+      "value": 3.9,
+      "status": "MEASURED",
+      "unit": "LU",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "per_ref": {
+        "ref1": 3.5,
+        "ref2": 3.3,
+        "ref3": 3.3,
+        "ref4": 4.3,
+        "ref5": 10.2,
+        "ref6": 10.3
+      }
+    },
+    "true_peak_ceiling_dbfs": {
+      "value": -1.0,
+      "status": "CHOSEN",
+      "unit": "dBFS",
+      "note": "MEASURED ref true-peak median -1.4 dBFS"
+    },
+    "pause_room_tone_median_dbfs": {
+      "value": -47.675,
+      "status": "MEASURED",
+      "unit": "dBFS",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "per_ref": {
+        "ref1": -44.29,
+        "ref2": -47.9,
+        "ref3": -47.06,
+        "ref4": -52.135,
+        "ref5": -54.82,
+        "ref6": -47.45
+      }
+    },
+    "speech_median_dbfs": {
+      "value": -25.02,
+      "status": "MEASURED",
+      "unit": "dBFS",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ]
+    },
+    "quiet_floor_p5_dbfs": {
+      "value": -50.827,
+      "status": "MEASURED",
+      "unit": "dBFS",
+      "from": [
+        "ref1",
+        "ref2",
+        "ref3",
+        "ref4",
+        "ref5",
+        "ref6"
+      ],
+      "note": "5th percentile of 0.5 s windows; a music bed raises this"
+    },
+    "music": {
+      "value": "none",
+      "status": "CHOSEN",
+      "note": "your instruction: no music"
+    }
+  },
+  "derived_from": "styles/live-shot-plain.json (v1), changed by feedback.md",
+  "end": {
+    "fade_out_s": {
+      "value": 1.0,
+      "status": "CHOSEN",
+      "note": "feedback 02:13: 1 s fade of picture and sound at the end",
+      "unit": "s"
+    }
+  }
+}

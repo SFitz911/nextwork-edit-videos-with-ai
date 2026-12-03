@@ -1,0 +1,12 @@
+{
+  "name": "ref6",
+  "source": "refs/ref6.mp4",
+  "words": "words/ref6.json",
+  "edit": "transcripts/ref6.edit.txt",
+  "subject": {
+    "name": "Jessica Meir",
+    "subtitle": "NASA astronaut, live interview, September 2019",
+    "portrait_source_s": 20.0
+  },
+  "note": "Clip inputs only (paths, and the subject shown on the card). No style values here. Subject read from the on-screen name tag 'JESSICA MEIR' (chest patch, frames at 5 s and 20 s) and from the graphic card at 40 s ('Live Interviews with Jessica Meir', 'September 4, 2019'). portrait_source_s 20.0 is a speaker frame inside the first speaker shot (0 to 39.67 s, the scene cut list in styles/live-shot-plain.json)."
+}

@@ -1,0 +1,5 @@
+$ rm -rf /tmp/evaiv && mkdir /tmp/evaiv && cp -r raw words styles tools transcripts clips /tmp/evaiv/ && (cd /tmp/evaiv && python3 -I tools/transcript_edit.py render verify >/dev/null && python3 -c "import subprocess;o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration:stream=width,height','-of','csv=p=0','edits/verify/render.mp4'],capture_output=True,text=True).stdout;d=[float(x) for x in o.replace(chr(10),',').split(',') if x.replace('.','').isdigit() and '.' in x][0];assert abs(d-135.8)<0.5,o") && echo EVAI OK
+
+EVAI OK
+
+[exit code 0]
